@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/sleep_db}
+    username: ${DB_USER:app_user}
+    password: ${DB_PASS:app_password}
+  jpa:
+    hibernate:
+      ddl-auto: update   # or validate / none + Flyway
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
