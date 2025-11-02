@@ -1,0 +1,10 @@
+## Setup
+1. Install Docker Desktop + Java (same version as project).
+2. Clone the repo.
+3. Copy env: `cp .env.example .env`
+4. Start DB: `docker compose up -d`
+5. Run app: `./mvnw spring-boot:run`
+
+### Useful
+- Reset DB: `docker compose down -v && docker compose up -d`
+- DB shell: `docker exec -it sleepapp-db psql -U app_user -d sleep_db`
